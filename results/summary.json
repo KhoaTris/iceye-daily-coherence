@@ -1,0 +1,44 @@
+{
+ "cells": 1442204,
+ "pairs": 120,
+ "calm_pairs": 105,
+ "causes": {
+  "trees": {
+   "at_best": 0.59,
+   "lost_per_100_m_orbit_distance": 0.128,
+   "lost_per_day": 0.024,
+   "explained_by_orbit_and_time": 0.91,
+   "explained_by_orbit_alone": 0.86,
+   "explained_by_time_alone": 0.24
+  },
+  "shrubs": {
+   "at_best": 0.64,
+   "lost_per_100_m_orbit_distance": 0.118,
+   "lost_per_day": 0.022,
+   "explained_by_orbit_and_time": 0.93,
+   "explained_by_orbit_alone": 0.88,
+   "explained_by_time_alone": 0.24
+  },
+  "grass": {
+   "at_best": 0.86,
+   "lost_per_100_m_orbit_distance": 0.097,
+   "lost_per_day": 0.013,
+   "explained_by_orbit_and_time": 0.97,
+   "explained_by_orbit_alone": 0.94,
+   "explained_by_time_alone": 0.21
+  },
+  "bare ground": {
+   "at_best": 0.88,
+   "lost_per_100_m_orbit_distance": 0.1,
+   "lost_per_day": 0.011,
+   "explained_by_orbit_and_time": 0.97,
+   "explained_by_orbit_alone": 0.95,
+   "explained_by_time_alone": 0.19
+  }
+ },
+ "changed_on_calm_days": {
+  "median": 0.0047,
+  "highest": 0.0491
+ },
+ "changed_last_day": 0.3206
+}
